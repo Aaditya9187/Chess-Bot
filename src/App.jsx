@@ -131,6 +131,9 @@ const App = () => {
           <h1 className="chess-title text-6xl text-amber-900 mb-4">
             Chess Master
           </h1>
+          <p className="chess-subtitle text-xl text-amber-700 mb-2">
+            By 🧑‍💻 Aaditya Chhatraliya
+          </p>
           <p className="chess-subtitle text-xl text-amber-700 mb-12">
             Choose your side
           </p>
